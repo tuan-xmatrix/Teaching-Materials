@@ -522,7 +522,7 @@ print(content)
 
 Xây dựng chương trình quản lý danh sách khác hàng với các chức năng:
 
-1. Đếm sô khách hàng
+1. Đếm số khách hàng
 2. Hiển thị danh sách họ tên khách hàng.
 3. Hiển thị thông tin khách hàng có tên: Sophia Garcia
 4. Tính tuổi trung bình của khách hàng.
