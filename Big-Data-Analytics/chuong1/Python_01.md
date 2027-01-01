@@ -502,13 +502,13 @@ except ZeroDivisionError:
 
 ```python
 # Write data
-with open("students.txt", "w", encoding="utf-8") as file:
+with open("data/students.txt", "w", encoding="utf-8") as file:
     file.write("An\n")
     file.write("Binh\n")
     file.write("Cuong\n")
 
 # Read data
-with open("students.txt", "r", encoding="utf-8") as file:
+with open("data/students.txt", "r", encoding="utf-8") as file:
     content = file.read()
 
 print(content)
